@@ -1,0 +1,328 @@
+/*animations*/
+body{
+    opacity: 0;
+    transform: translateY(20px);
+    animation: fadeInUp 1s ease-out forwards;
+}
+.page-name{
+font-family: Verdana, Geneva, Tahoma, sans-serif;
+color: white;
+}
+
+@keyframes fadeInUp {
+    to{
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/*animation : scroll fluide*/
+html{
+    scroll-behavior: smooth;
+}
+
+/*animation : effet survol*/
+.card:hover, button:hover, img:hover {
+    transform: scale(1.30);
+    transition: transform 0.3s ease;
+}
+
+
+header {
+    /* mettre acceuil (...) contact devant h.m.... */
+    display: flex;
+    /* mettre acceuil (...) contact a droite */
+    justify-content: space-between;
+    background-color: burlywood;
+    align-items: center;
+    padding: 30px;
+    border-bottom: 2px solid burlywood;
+}
+ul {
+    /* mettre acceuil (...) contact a droite  sur une meme ligne*/
+    display: flex;
+    /* mettre acceuil (...) contact a droite sur une meme ligne et espacé */
+    gap: 30px;
+    /* faire disparaitre les points */
+    list-style: none;
+}
+
+/* pour supprimer l'espace d'en haut */
+* {
+    margin: 0px;
+}
+a {
+    text-decoration: none;
+    color: inherit;
+}
+button{
+    border: 1px solid black;
+    border-radius: 20px;
+    padding: 10px;
+    border: none;
+    color: chocolate;
+    background-color: white;
+}
+section{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+    padding: 40px;
+    
+    
+}
+.info{
+    background-color: burlywood;
+    color: white;
+}
+.projet{
+    background-color: black;
+    color: white;
+}
+.description, .image{
+    flex: 1;
+    align-items: center; 
+    
+}
+
+
+.sect1{
+    align-items: center;
+    justify-content: center;
+    
+}
+.def{
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+
+.description{
+    padding-left: 270px;
+    padding-bottom: 100px;
+    padding-right: 150px;
+    padding-top: 100px;
+}
+img{
+    border-radius: 40px;
+}
+.Apropos{
+    color: white;
+    text-align: center;
+      
+    .moi{
+        padding-bottom: 20px;
+    }
+     
+}
+.chiffres{
+  display: flex;
+  justify-content: space-between;
+  gap: 200px;
+  text-align: center;
+  justify-content: center; 
+  color: blueviolet;
+  padding-bottom: 20px;
+  .n{
+    color: white;
+  }
+}
+ .sect2{
+    border-bottom: 2px solid;
+    background-color: black;
+ }
+ .sect1{
+    border-bottom: 2px solid black;
+ }
+
+ /*partie Réalisation*/
+.sect3{
+    text-align: center;
+    justify-content: center;
+    flex-direction: column;
+    border-bottom: 2px solid white;
+}
+
+.g{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+.l{
+    width: 200px;
+    text-align: center;
+}
+.l img{
+    width: 100%;
+    height: auto;
+    display: block;
+    margin-bottom: 10px;
+}
+ 
+/* Partie compétences */
+.sect4{
+    text-align: center;
+    justify-content: center;
+    border-bottom: 2px solid white;
+
+.skills{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    max-width: 600px;
+    margin: 20px auto;
+}
+.skill{
+    display: flex;
+    align-items: center;
+    width: 48%;
+    margin-bottom: 20px;
+}
+.skill-name{
+    flex: 1;
+    font-size: 14px;
+    color: #333;
+}
+.progress-bar-container{
+    flex: 2;
+    height: 6px;
+    background-color: #e0e0e0;
+    margin: 0 10px;
+    border-radius: 3px;
+    overflow: hidden;
+}
+.progress-bar{
+    height: 100%;
+    background-color: blueviolet;
+    transition: width 0.4s ease;
+}
+.skill-percentage{
+    font-size: 14px;
+    color: blueviolet;
+}
+flex-direction: column;
+}
+ body{
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+ }
+
+.sect5{
+    background-color: #f3e8ff;
+    justify-content: center;
+
+    .testimonial-slider {
+        padding: 40px;
+        text-align: center;
+        overflow: hidden;
+    }
+    .slider-container {
+        display: flex
+        transition: transform 0.5s ease-in-out;
+        width: max-content;
+    }
+    .slide {
+        min-width: 100%;
+        box-sizing: border-box;
+        padding: 20px;
+    }   
+}
+
+.sect6 {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: white;
+  color: #333;
+}
+
+.contact-page {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.contact-container {
+  display: flex;
+  flex-wrap: wrap;
+  padding: 40px;
+  gap: 40px;
+  justify-content: center;
+}
+
+.contact-info, .contact-form {
+  flex: 1 1 300px;
+  max-width: 500px;
+}
+
+.contact-info h2, .contact-form h2 {
+  margin-bottom: 20px;
+  color:#6a0dad ;
+}
+
+.contact-info ul {
+  list-style: none;
+  padding: 0;
+}
+
+.contact-info li {
+  margin-bottom: 10px;
+  font-size: 1.1em;
+  flex-direction: column;
+}
+.partenariat{
+    padding-bottom: 20px;
+}
+
+.contact-info i {
+  margin-right: 10px;
+  color: #6a0dad;
+}
+
+.social-icons {
+  margin-top: 20px;
+}
+
+.social-icons a {
+  margin-right: 15px;
+  font-size: 1.5em;
+  color: #6a0dad;
+  text-decoration: none;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 1em;
+}
+
+.contact-form button {
+  background-color: #000;
+  color: #fff;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 1em;
+}
+
+.footer {
+  background-color: burlywood;
+  padding: 20px;
+  text-align: center;
+  border-top: 1px solid #ddd;
+}
+
+.footer nav {
+  margin-bottom: 10px;
+}
+
+.footer nav a {
+  margin: 0 10px;
+  color: #6a0dad;
+  text-decoration: none;
+  font-weight: bold;
+}
